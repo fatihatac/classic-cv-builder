@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@layer base {
+  @media print {
+    @page {
+      margin: 0;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    /* Reset layout constraints for printing */
+    html, body, #root {
+      height: auto !important;
+      overflow: visible !important;
+      width: 100% !important;
+    }
+  }
+}
+
+/* Force SVG styling for PDF export compatibility */
+.pdf-icon {
+  fill: none !important;
+  stroke: black !important;
+  stroke-width: 1.5px !important;
+}
